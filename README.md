@@ -6,14 +6,14 @@
 <!-- Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI-powered+apps%2C+RAG+systems+%26+vision+pipelines;Shipping+full-stack+platforms+in+TypeScript%2C+React+%26+FastAPI;Crafting+3D+worlds+%26+games+in+Unity%2C+Unreal+%26+Blender" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Building+AI-powered+apps%2C+RAG+systems+%26+vision+pipelines;Shipping+full-stack+platforms+in+TypeScript%2C+React+%26+FastAPI;Crafting+3D+worlds+%26+games+in+Unity%2C+Unreal+%26+Blender" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Social & Contact Badges -->
 <p align="center">
   <a href="mailto:gauthamharishvar.k2025aids@sece.ac.in">
-    <img src="https://img.shields.io/badge/Email-gauthamharishvar.k2025aids%40sece.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/gautham-harishvar-9a1053304/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
