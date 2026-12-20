@@ -139,7 +139,18 @@ I'm a second-year **B.Tech Artificial Intelligence & Data Science** student at *
 
 ---
 
-### More AI, Hackathon & Engineering Builds
+### Game Development & 3D Projects
+
+| Project | What It Is | Engine / Tools |
+| :--- | :--- | :--- |
+| **OUTRUN** | Finished 3D game build | `Game Engine` `3D` |
+| **THE MASQUERADE** | Finished 3D game build | `Game Engine` `3D` |
+| **BeforeTheLight** | 3D game project | `Unreal Engine 5.7` `3D` |
+| **3D Models & Environments** | Custom 3D assets and scenes for game pipelines | `Blender` `Unity` `UE 5.7` |
+
+---
+
+### AI, FinTech & Media Pipelines
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
@@ -148,8 +159,20 @@ I'm a second-year **B.Tech Artificial Intelligence & Data Science** student at *
 | **SportSight** | Full-stack sports analytics platform with ML models, FastAPI backend, frontend, and Docker Compose | `Python` `ML` `Docker` |
 | **LendScope AI** | AI underwriting & document intelligence engine with RAG pipelines and automated risk calculations | `Python` `RAG` `AI Agents` |
 | **BorrowBetter – NovaAI** | AI loan assistance & comparison platform powered by **Amazon Nova (AWS Bedrock)** and RAG | `Python` `AWS Bedrock` `RAG` |
+| **Finance Navigator** | AI Financial Copilot with full-stack backend, frontend, and local financial database | `Python` `Node.js` `SQLite` |
 | **Rendermusik** | AI-powered music/audio web app proxying Amazon Nova via Flask & Bedrock | `Python` `Flask` `JavaScript` |
-| **SubtitleOverlay** | Transparent `.webm` subtitle video renderer built with Python & custom typography rendering | `Python` `Video Rendering` |
+| **Whisper & SubtitleOverlay** | Audio transcription (`transcribe.py`), forced alignment (`align.py`), and transparent `.webm` subtitle video renderer | `Python` `Whisper` `Video Rendering` |
+
+---
+
+### Systems, Web & Academic Builds
+
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **Code_Insomnia** | Modern React + TypeScript + Vite web app with receipt workflows and state store | `TypeScript` `React` `Vite` |
+| **Skill-Exchange DBMS** | Student skill-exchange & request management system with DAO/JDBC database architecture | `Java` `SQL` `JDBC` |
+| **Bus Ticket Booking** | Full-stack bus reservation and ticketing web application | `JavaScript` `Node.js` |
+| **Airline Seat Booking System** | Desktop CRUD seat reservation app with validation and MySQL database bootstrapping | `Python` `Tkinter` `MySQL` |
 
 ---
 
