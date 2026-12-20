@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Gautham%20Harishvar%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Full-Stack%20%26%20Game%20Dev%20%7C%203x%20Hackathon%20Finalist&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Gautham Harishvar K Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Gautham%20Harishvar%20K&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Game%20Dev%20%E2%80%A2%203x%20Hackathon%20Finalist&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Gautham Harishvar K Banner" />
 </div>
 
 <!-- Typing Subtitle -->
